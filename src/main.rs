@@ -182,7 +182,7 @@ fn hash(
         hasher.finalize().to_vec()
     };
 
-    println!("{}", hex::encode(hash));
+    println!("{}", const_hex::encode(hash));
 
     Ok(())
 }

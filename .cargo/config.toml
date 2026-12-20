@@ -6,3 +6,6 @@ rustflags = ["-C", "link-arg=-lgcc"]
 
 [build]
 rustflags = ["--cfg=has_std"]
+
+[registry]
+global-min-publish-age = "3 days"
